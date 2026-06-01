@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>TETRIS</h1>
+        </header>
+
+        <main class="play-area">
+            <canvas id="board" width="300" height="600"></canvas>
+
+            <aside class="side-panel">
+                <div class="panel-box">
+                    <h2>Score</h2>
+                    <p id="score">0</p>
+                </div>
+                <div class="panel-box">
+                    <h2>Lines</h2>
+                    <p id="lines">0</p>
+                </div>
+                <div class="panel-box">
+                    <h2>Level</h2>
+                    <p id="level">1</p>
+                </div>
+                <div class="panel-box">
+                    <h2>Next</h2>
+                    <canvas id="next" width="120" height="120"></canvas>
+                </div>
+                <button id="start-btn" class="primary-btn">Start</button>
+                <button id="pause-btn" class="secondary-btn" disabled>Pause</button>
+            </aside>
+        </main>
+
+        <section class="controls">
+            <h3>Controls</h3>
+            <ul>
+                <li><strong>&larr; / &rarr;</strong> Move</li>
+                <li><strong>&darr;</strong> Soft drop</li>
+                <li><strong>&uarr; / X</strong> Rotate right</li>
+                <li><strong>Z</strong> Rotate left</li>
+                <li><strong>Space</strong> Hard drop</li>
+                <li><strong>P</strong> Pause</li>
+            </ul>
+        </section>
+
+        <div id="game-over" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>Game Over</h2>
+                <p>Final score: <span id="final-score">0</span></p>
+                <button id="restart-btn" class="primary-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="tetris.js"></script>
+</body>
+</html>

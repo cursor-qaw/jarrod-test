@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  html-lint:
+    name: HTML lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install htmlhint
+        run: npm install -g htmlhint@1.1.4
+      - name: Lint index.html
+        run: htmlhint --config .htmlhintrc index.html
+
+  content-check:
+    name: Jam content check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify each jam card has matching CSS
+        run: bash scripts/check-jams.sh

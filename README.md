@@ -4,8 +4,8 @@ Jarrod's test repo to practice GH interactions.
 
 ## The Jam Pantry
 
-A small static website that lists four classic types of jam: strawberry,
-raspberry, blueberry, and apricot.
+A small static website that lists five classic types of jam: strawberry,
+raspberry, blueberry, apricot, and fig.
 
 ### Files
 

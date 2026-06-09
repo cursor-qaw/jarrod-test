@@ -11,6 +11,9 @@ raspberry, blueberry, and apricot.
 
 - `index.html` — page markup
 - `styles.css` — page styling
+- `clock.html` — a small companion page that tells the local time
+- `clock.css` — clock-specific styling
+- `clock.js` — clock behavior
 
 ### Running locally
 

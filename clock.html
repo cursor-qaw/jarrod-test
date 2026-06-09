@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Pantry Clock — A Tiny Time Teller</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="clock.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Tick · Tock · Toast</p>
+      <h1>The Pantry Clock</h1>
+      <p class="tagline">A small time teller, simmering away in the corner of the pantry.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="clock-card" aria-label="Current time">
+      <p class="clock-date" id="clock-date">&nbsp;</p>
+      <p class="clock-time">
+        <span id="clock-time">--:--:--</span>
+        <span class="clock-meridiem" id="clock-meridiem">--</span>
+      </p>
+      <p class="clock-zone" id="clock-zone">&nbsp;</p>
+    </section>
+
+    <section class="intro">
+      <h2>About this clock</h2>
+      <p>
+        It updates once a second using your browser's local time. No servers,
+        no spices, just a little JavaScript and a wall to hang it on.
+      </p>
+      <p>
+        <a href="index.html">← Back to the Jam Pantry</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with seconds, minutes, and the occasional hour.</p>
+  </footer>
+
+  <script src="clock.js"></script>
+</body>
+</html>
